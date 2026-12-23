@@ -91,6 +91,8 @@ Currently building AI projects, participating in hackathons, and continuously ex
 
 
 ## 🚀 Featured Projects
+[2026 Hotai AI Automotive Hackathon](https://github.com/pariskiter/Projects/tree/main/EVision)
+
 [Amazon Recommender System(Kaggle 1st place)](https://github.com/pariskiter/Projects/tree/main/NYU)
 
 [Online Retail customer segmentation & recommender system](https://github.com/pariskiter/Projects/tree/main/Customer%20Segmentation%20%26%20Recommendation%20System)
@@ -98,8 +100,6 @@ Currently building AI projects, participating in hackathons, and continuously ex
 [Amazon Product Reviews Recommender System](https://github.com/pariskiter/Projects/tree/main/Amazon%20Product%20Reviews)
 
 [IMDb Movie Recommender System](https://github.com/pariskiter/Projects/tree/main/IMDb)
-
-2026 Hotai AI Automotive Hackathon *(In Progress)*
 
 
 ## 📌 Currently Learning
